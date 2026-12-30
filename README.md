@@ -30,13 +30,13 @@ I turn raw business data into clear dashboards and decisions. Based in **Pune**,
 
 | Project | What it does | Tools |
 |---|---|---|
+| [Supply Chain Analysis](https://github.com/adityavaidya-data/supply-chain-analytics) ([live](https://adityavaidya-data.github.io/supply-chain-analytics/)) | 12,000 orders: same-day delivery is late seven times out of eight, because the delay starts in the warehouse | SQL, Power BI, Tableau, Excel |
 | [Olist E-Commerce Analysis](https://github.com/adityavaidya-data/olist-ecommerce-analysis) ([live](https://adityavaidya-data.github.io/olist-ecommerce-analysis/)) | 99,441 orders: just 7% arrive late, but over half of those get one star | SQL, Power BI, Tableau, Excel |
 | [Kickstarter Crowdfunding Analysis](https://github.com/adityavaidya-data/kickstarter-crowdfunding-analysis) ([live](https://adityavaidya-data.github.io/kickstarter-crowdfunding-analysis/)) | 365,892 campaigns: only 38% get funded, and small goals win far more often | SQL, Power BI, Tableau, Excel |
 | [Adidas Sales Analysis](https://github.com/adityavaidya-data/adidas-sales-analysis-powerbi) | 182M in sales by month, region, product, retailer and channel | Power BI, DAX |
 | [Superstore Sales Trend Analysis](https://github.com/adityavaidya-data/superstore-sales-tableau) | 2.3M in sales by category, segment and state, with a Top-N filter | Tableau |
 | [Superstore Sales, Profit & Quantity Report](https://github.com/adityavaidya-data/superstore-sales-profit-report-powerbi) | Multi-page report with navigation, maps and drill-through | Power BI, DAX |
 | [Zomato Restaurant Analytics](https://github.com/adityavaidya-data/zomato-restaurant-analytics) | 10,000+ row restaurant dataset: restaurant performance and customer preferences | SQL, Excel, Power BI, Tableau |
-| [Supply Chain Management Analytics](https://github.com/adityavaidya-data/supply-chain-analytics) | Supply chain KPIs and operational insights | Power BI, Excel |
 
 ---
 
