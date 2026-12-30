@@ -5,7 +5,7 @@
 I turn raw business data into clear dashboards and decisions. Based in **Pune**, open to Data Analyst roles across India, and available to **join immediately**.
 
 - 💼 Data Analyst Intern at **AI Variant** (Jul 2025 – Apr 2026): analysed **100K+ rows** of business data and built **5 interactive KPI dashboards**
-- 🎓 B.Tech (2026), Government College of Engineering, Amravati · **ExcelR Certified Data Analyst**
+- 🎓 B.Tech (2026), Government College of Engineering, Amravati · ExcelR Data Analyst course (certificate awaited)
 - ✨ Using Generative AI and prompt engineering to speed up analysis and reporting
 
 🌐 **Portfolio:** [adityavaidya-data.github.io](https://adityavaidya-data.github.io)  
@@ -30,11 +30,12 @@ I turn raw business data into clear dashboards and decisions. Based in **Pune**,
 
 | Project | What it does | Tools |
 |---|---|---|
+| [Olist E-Commerce Analysis](https://github.com/adityavaidya-data/olist-ecommerce-analysis) ([live](https://adityavaidya-data.github.io/olist-ecommerce-analysis/)) | 99,441 orders: just 7% arrive late, but over half of those get one star | SQL, Power BI, Tableau, Excel |
+| [Kickstarter Crowdfunding Analysis](https://github.com/adityavaidya-data/kickstarter-crowdfunding-analysis) ([live](https://adityavaidya-data.github.io/kickstarter-crowdfunding-analysis/)) | 365,892 campaigns: only 38% get funded, and small goals win far more often | SQL, Power BI, Tableau, Excel |
 | [Adidas Sales Analysis](https://github.com/adityavaidya-data/adidas-sales-analysis-powerbi) | 182M in sales by month, region, product, retailer and channel | Power BI, DAX |
 | [Superstore Sales Trend Analysis](https://github.com/adityavaidya-data/superstore-sales-tableau) | 2.3M in sales by category, segment and state, with a Top-N filter | Tableau |
 | [Superstore Sales, Profit & Quantity Report](https://github.com/adityavaidya-data/superstore-sales-profit-report-powerbi) | Multi-page report with navigation, maps and drill-through | Power BI, DAX |
 | [Zomato Restaurant Analytics](https://github.com/adityavaidya-data/zomato-restaurant-analytics) | 10,000+ row restaurant dataset: restaurant performance and customer preferences | SQL, Excel, Power BI, Tableau |
-| [Kickstarter Crowdfunding Analysis](https://github.com/adityavaidya-data/kickstarter-crowdfunding-analysis) | Campaign performance and funding trends, successful vs failed campaigns | SQL, Power BI, Tableau, Excel |
 | [Supply Chain Management Analytics](https://github.com/adityavaidya-data/supply-chain-analytics) | Supply chain KPIs and operational insights | Power BI, Excel |
 
 ---
