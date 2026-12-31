@@ -1,11 +1,11 @@
 # Hi, I'm Aditya Vaidya 👋
 
-### Data Analyst | SQL · Power BI · Tableau · Advanced Excel · Python
+### Data Analyst | SQL · Power BI · Tableau · Advanced Excel
 
 I turn raw business data into clear dashboards and decisions. Based in **Pune**, open to Data Analyst roles across India, and available to **join immediately**.
 
-- 💼 Data Analyst Intern at **AI Variant** (Jul 2025 – Apr 2026): analysed **100K+ rows** of business data and built **5 interactive KPI dashboards**
-- 🎓 B.Tech (2026), Government College of Engineering, Amravati · ExcelR Data Analyst course (certificate awaited)
+- 📘 **Data Analyst Program, ExcelR Pune** (Jul 2026 – Present): Advanced Excel, SQL, Power BI and Tableau, with Python and Generative AI as value-added courses
+- 🎓 B.Tech (2026), Government College of Engineering, Amravati
 - ✨ Using Generative AI and prompt engineering to speed up analysis and reporting
 
 🌐 **Portfolio:** [adityavaidya-data.github.io](https://adityavaidya-data.github.io)  
@@ -19,7 +19,6 @@ I turn raw business data into clear dashboards and decisions. Based in **Pune**,
 ![Power BI](https://img.shields.io/badge/Power%20BI-DAX%20%7C%20Power%20Query-F2C811?style=flat&logo=powerbi&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
 ![Excel](https://img.shields.io/badge/Advanced%20Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
-![Python](https://img.shields.io/badge/Python-Pandas%20%7C%20NumPy-3776AB?style=flat&logo=python&logoColor=white)
 ![ChatGPT](https://img.shields.io/badge/GenAI-Prompt%20Engineering-412991?style=flat&logo=openai&logoColor=white)
 
 **Core strengths:** data cleaning · exploratory data analysis (EDA) · data modeling · KPI dashboards · data storytelling · business reporting
