@@ -34,9 +34,9 @@ I turn raw business data into clear dashboards and decisions. Based in **Pune**,
 | [Olist E-Commerce Analysis](https://github.com/adityavaidya-data/olist-ecommerce-analysis) ([live](https://adityavaidya-data.github.io/olist-ecommerce-analysis/)) | 99,441 orders: just 7% arrive late, but over half of those get one star | SQL, Power BI, Tableau, Excel |
 | [Kickstarter Crowdfunding Analysis](https://github.com/adityavaidya-data/kickstarter-crowdfunding-analysis) ([live](https://adityavaidya-data.github.io/kickstarter-crowdfunding-analysis/)) | 365,892 campaigns: only 38% get funded, and small goals win far more often | SQL, Power BI, Tableau, Excel |
 | [Zomato Restaurant Analysis](https://github.com/adityavaidya-data/zomato-restaurant-analytics) ([live](https://adityavaidya-data.github.io/zomato-restaurant-analytics/)) | 9,551 restaurants: more than one in five ratings are just "not rated yet", which hides the true average | SQL, Power BI, Tableau, Excel |
-| [Adidas Sales Analysis](https://github.com/adityavaidya-data/adidas-sales-analysis-powerbi) | 182M in sales by month, region, product, retailer and channel | Power BI, DAX |
-| [Superstore Sales Trend Analysis](https://github.com/adityavaidya-data/superstore-sales-tableau) | 2.3M in sales by category, segment and state, with a Top-N filter | Tableau |
-| [Superstore Sales, Profit & Quantity Report](https://github.com/adityavaidya-data/superstore-sales-profit-report-powerbi) | Multi-page report with navigation, maps and drill-through | Power BI, DAX |
+| [Superstore Sales and Profit Analysis](https://github.com/adityavaidya-data/superstore-sales-profit-report-powerbi) ([live](https://adityavaidya-data.github.io/superstore-sales-profit-report-powerbi/)) | 10,192 order lines: above a 20% discount, 97 of 100 lose money | SQL, Power BI |
+| [Adidas US Sales Analysis](https://github.com/adityavaidya-data/adidas-sales-analysis-powerbi) ([live](https://adityavaidya-data.github.io/adidas-sales-analysis-powerbi/)) | $900M in sales: 2021 grew four times because 41 new states were added, while the first nine fell | SQL, Power BI |
+| [Superstore Sales Dashboard](https://github.com/adityavaidya-data/superstore-sales-tableau) | Interactive dashboard of sales by category, segment, state and month, with a Top-N filter | Tableau |
 
 ---
 
